@@ -11,8 +11,8 @@ if SERVER then
         difficultyPerMin = "zambies_glee*1.5", -- difficulty per minute
         startingBudget = "zambies_glee",
         spawnCountPerDifficulty = "zambies_glee",
-        startingSpawnCount = "zambies_glee*2",
-        maxSpawnCount = "zambies_glee*1.25",
+        startingSpawnCount = "zambies_glee_thehorde",
+        maxSpawnCount = "zambies_glee_thehorde",
         maxSpawnDist = "zambies_glee",
         hordeSpawn = true,
         roundStartSound = "hl2/sound/music/hl1_song20.mp3",
