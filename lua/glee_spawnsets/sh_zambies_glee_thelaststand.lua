@@ -7,11 +7,12 @@ if SERVER then
     local setSv = {
         prettyName = "THE LAST STAND",
         description = "The motivation of a living soul, backed into a corner... Cannot be understated.",
-        waveInterval = "zambies_glee",
+        waveInterval = "zambies_glee*0.5",
+        difficultyPerMin = "zambies_glee*1.5", -- difficulty per minute
         startingBudget = "zambies_glee",
         spawnCountPerDifficulty = "zambies_glee",
-        startingSpawnCount = "zambies_glee",
-        maxSpawnCount = "zambies_glee",
+        startingSpawnCount = "zambies_glee*2",
+        maxSpawnCount = "zambies_glee*1.25",
         maxSpawnDist = "zambies_glee",
         hordeSpawn = true,
         roundStartSound = "hl2/sound/music/hl1_song20.mp3",
