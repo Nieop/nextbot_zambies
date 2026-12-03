@@ -10,9 +10,11 @@ list.Set( "NPC", "terminator_nextbot_zambie", {
     Category = "Nextbot Zambies",
 } )
 
-ENT.CoroutineThresh = terminator_Extras.baseCoroutineThresh / 40
-ENT.ThreshMulIfDueling = 4 -- thresh is multiplied by this amount if we're closer than DuelEnemyDist
-ENT.ThreshMulIfClose = 2 -- if we're closer than DuelEnemyDist * 2
+terminator_Extras.zambieBaseCoroutineThresh = terminator_Extras.baseCoroutineThresh / 80
+
+ENT.CoroutineThresh = terminator_Extras.zambieBaseCoroutineThresh
+ENT.ThreshMulIfDueling = 3 -- thresh is multiplied by this amount if we're closer than DuelEnemyDist
+ENT.ThreshMulIfClose = 1.5 -- if we're closer than DuelEnemyDist * 2
 ENT.MaxPathingIterations = 2500
 
 ENT.isTerminatorHunterChummy = "zambies"
