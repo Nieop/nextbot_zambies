@@ -1,0 +1,8 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "zambie_elite/elite_orange"
+	"$selfillum" 1
+	"$selfillummask" "zambie_elite/elite_orange_glow"
+	"$selfillumtint" "[1.6 1.6 1.6]"
+	"$model" 1
+}

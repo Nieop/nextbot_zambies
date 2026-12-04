@@ -1,0 +1,11 @@
+"VertexLitGeneric"
+{
+    "$basetexture" "atomic/concrete_road"
+    "$surfaceprop" "concrete"
+    "$model" 1
+    "$phong" 1
+    "$phongexponent" 8
+    "$phongboost" 0.25
+    "$phongfresnelranges" "[0.1 0.5 1.0]"
+    "$halflambert" 1
+}

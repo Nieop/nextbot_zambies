@@ -1,0 +1,11 @@
+// hopper mine body with the lamp plate repainted to match the surrounding metal
+"VertexLitGeneric"
+{
+	"$baseTexture" "atomic/combine_mine_blue"
+	"$surfaceprop" "metal"
+	"$bumpmap" "models/Combine_Mine/combine_mine03_normal"
+	"$phong" "1"
+	"$phongboost" "5"
+	"$phongexponent" "15"
+	"$phongfresnelranges"	"[.1 .5 1.0]"
+}

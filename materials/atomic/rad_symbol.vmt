@@ -1,0 +1,11 @@
+// atomic elite hazard mark, projected above the shoulder crab
+// additive on purpose: the quad is white-on-alpha, and a translucent one draws the whole square
+// as a wash wherever the sprite colour is dark. additive sums nothing from the black pixels, so
+// only the trefoil shows, and the brightness falloff baked into its colour reads as the fade
+"UnlitGeneric"
+{
+	"$basetexture" "atomic/rad_symbol"
+	"$vertexcolor" "1"
+	"$additive" "1"
+	"$nocull" "1"
+}

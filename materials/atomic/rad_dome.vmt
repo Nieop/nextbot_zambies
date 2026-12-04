@@ -1,0 +1,11 @@
+// radiation AOE shell, drawn as a triangle mesh by terminator_radiationpulse
+// translucent, not additive: a mesh cannot take render.SetBlend, so the opacity ceiling is baked
+// into this texture's alpha and the damage scale rides on the vertex alpha
+"UnlitGeneric"
+{
+	"$basetexture" "atomic/rad_dome"
+	"$vertexcolor" "1"
+	"$vertexalpha" "1"
+	"$translucent" "1"
+	"$nocull" "1"
+}

@@ -1,0 +1,15 @@
+// the atomic's body: the stock road tile, but repeated so the asphalt grain reads finer on a model
+// this size. scale > 1 repeats the texture more often ( smaller grain ), < 1 stretches it out.
+// that number is the only knob here -- change it and run mat_reloadallmaterials in console
+"VertexLitGeneric"
+{
+    "$basetexture" "phoenix_storms/road"
+    "$basetexturetransform" "center .5 .5 scale 2 2 rotate 0 translate 0 0"
+    "$surfaceprop" "concrete"
+    "$model" 1
+    "$phong" 1
+    "$phongexponent" 10
+    "$phongboost" 0.25
+    "$phongfresnelranges" "[0.1 0.5 1.0]"
+    "$halflambert" 1
+}

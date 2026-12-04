@@ -1,0 +1,8 @@
+// the billboard state light on the atomic's hopper mine, drawn with render.DrawSprite
+"UnlitGeneric"
+{
+	"$basetexture" "atomic/mine_glow"
+	"$vertexcolor" "1"
+	"$additive" "1"
+	"$nocull" "1"
+}

@@ -67,6 +67,7 @@ function ENT:DoSpawnPool()
         { class = "terminator_nextbot_zambiephantom",       diffAdded = 20, diffNeeded = 75, passChance = 95, maxAtOnce = 2 },
 
         { class = "terminator_nextbot_zambiemecha",         diffAdded = 35, diffNeeded = 90, passChance = 88, spawnSlot = "miniboss" },
+        { class = "terminator_nextbot_zambieatomic",        diffAdded = 35, diffNeeded = 90, passChance = 90, spawnSlot = "miniboss" },
         { class = "terminator_nextbot_zambietank",          diffAdded = 40, diffNeeded = 90, passChance = 50, spawnSlot = "miniboss" },
         { class = "terminator_nextbot_zambienecro",         diffAdded = 40, diffNeeded = 90, passChance = 50, spawnSlot = "miniboss" },
         { class = "terminator_nextbot_zambiephantomelite",  diffAdded = 70, diffNeeded = 90, passChance = 96, spawnSlot = "miniboss" },

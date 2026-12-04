@@ -2054,3 +2054,19 @@ function ENT:DoCustomTasks( defaultTasks )
         },
     }
 end
+
+-- radiation AOE -------------------------------------------------------------------------------
+-- drops a persisting hot zone at our feet ( or at another spot ). the system is shared, see
+-- lua/autorun/server/zambie_radiation.lua, so an atomic elite or anything else calls it the same way:
+--
+--   self:CreateRadiationField( 300, 8, 10 ) -- radius, damage every 0.5s, lifetime in seconds
+--
+-- damage is per half second, not a total, and the field never hurts its owner
+function ENT:CreateRadiationField( radius, damage, lifetime, pos )
+    if not SERVER then return end
+
+    local spawnField = ( terminator_Extras and terminator_Extras.zamb_RadiationField ) or zamb_RadiationField
+    if not spawnField then return end
+
+    return spawnField( pos or self:GetPos(), radius, damage, lifetime, self )
+end
